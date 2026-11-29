@@ -889,3 +889,21 @@ button, input, select, textarea {
 .hero h1{ animation: zoomin 2s ease both; color:#f5d27a; }
 .hero p { animation: rise 1.5s ease 1.2s both;}
 .hero .btn { animation: rise 1.5s ease 2s both,glow 3s ease 3.5s infinite; }
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+    align-items: start;
+}
+.contact-detail,
+.conctact-detail {
+   grid-column: 1;
+}
+.contact-form {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+@media (max-width:768px){
+   .contact-wrapper { grid-template-columns: 1fr;}
+   .contact-form { grid-column: 1; grid-row: auto: }  
+}                  
